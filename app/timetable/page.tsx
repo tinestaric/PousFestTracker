@@ -125,7 +125,7 @@ export default function Timetable() {
           {timetable.day2 && timetable.day2.events && timetable.day2.events.length > 0 && (
             <div className="mb-12">
               <div className="flex items-center gap-3 mb-6">
-                <div className="p-3 bg-gradient-to-r from-purple-500 to-pink-400 rounded-xl shadow-lg">
+                <div className={`p-3 bg-gradient-to-r ${config.ui.primaryButton} rounded-xl shadow-lg`}>
                   <Calendar className="w-8 h-8 text-white" />
                 </div>
                 <h2 className="text-3xl font-bold text-white drop-shadow-lg">{timetable.day2.caption}</h2>
